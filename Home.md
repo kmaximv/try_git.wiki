@@ -1,5 +1,5 @@
 #### Обновление всех веток с origin
-'git fetch origin'
+`git fetch origin`
 
 ##### Подтянуть один коммит с другой ветки
 
