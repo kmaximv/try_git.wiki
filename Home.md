@@ -123,10 +123,10 @@ Git revert создает новый коммит, накладывающий о
 без -f будет ругаться что у вас версия младше чем в гитхабе и вам надо сделать pull
 
 
-##### Your local changes to the following files would be overwritten by merge:
+##### Скачать последние изменения репозитория, не удаляя локальные изменения 
 
     git stash save
-    git pull
+    git pull origin master
     git stash pop
 
 
