@@ -1,6 +1,8 @@
+Генерируем новый ключ
+
     ssh-keygen -t rsa -b 4096 -C "User@mail.com"
 
-Добавить публичный ключ на сайте https://github.com/settings/keys
+Добавляем публичный ключ на сайте https://github.com/settings/keys
 
 Тест соединения
 
